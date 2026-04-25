@@ -11,5 +11,8 @@ playlist = {
 	},	{
 		title = "Song_That_Might_Play_When_You_Fight_Sans.mp3",
 		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/CharacterThemes/NPCs/Comic/Song_That_Might_Play_When_You_Fight_Sans.mp3"
+	},	{
+		title = "Undertale_-_Bonetrousle.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/CharacterThemes/NPCs/Comic/Undertale_-_Bonetrousle.mp3"
 	},
 }
