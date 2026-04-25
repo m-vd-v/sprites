@@ -1,0 +1,15 @@
+playlist = {
+	{
+		title = "Bonetrousle_Ruscel.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/CharacterThemes/NPCs/Comic/Bonetrousle_Ruscel.mp3"
+	},	{
+		title = "MEGALOVANIA_(remix)_-_Smash_Bros_Ultimate_music.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/CharacterThemes/NPCs/Comic/MEGALOVANIA_(remix)_-_Smash_Bros_Ultimate_music.mp3"
+	},	{
+		title = "megalovania_but_its_in_swing_rhythm.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/CharacterThemes/NPCs/Comic/megalovania_but_its_in_swing_rhythm.mp3"
+	},	{
+		title = "Song_That_Might_Play_When_You_Fight_Sans.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/CharacterThemes/NPCs/Comic/Song_That_Might_Play_When_You_Fight_Sans.mp3"
+	},
+}
