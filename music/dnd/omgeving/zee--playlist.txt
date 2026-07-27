@@ -15,6 +15,9 @@ playlist = {
 		title = "Seasick.mp3",
 		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Seasick.mp3"
 	},	{
+		title = "Sea_Shanties_Resounding.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Sea_Shanties_Resounding.mp3"
+	},	{
 		title = "Seven_Seas.mp3",
 		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Seven_Seas.mp3"
 	},	{
