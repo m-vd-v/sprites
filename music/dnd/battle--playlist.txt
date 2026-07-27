@@ -66,6 +66,9 @@ playlist = {
 		title = "Final_Fantasy_XVI_OST_-_Battle_Theme.mp3",
 		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/battle/Final_Fantasy_XVI_OST_-_Battle_Theme.mp3"
 	},	{
+		title = "Fire_Emblem_Three_Houses_Fdlan_Winds_(Rain).mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/battle/Fire_Emblem_Three_Houses_Fdlan_Winds_(Rain).mp3"
+	},	{
 		title = "Inazuma11_OST_3_-_Blast.mp3",
 		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/battle/Inazuma11_OST_3_-_Blast.mp3"
 	},	{

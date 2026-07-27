@@ -1,0 +1,27 @@
+playlist = {
+	{
+		title = "Concertina_Man.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Concertina_Man.mp3"
+	},	{
+		title = "Fire_Emblem__Path_of_Radiance_--_Wonderful_Pirates.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Fire_Emblem__Path_of_Radiance_--_Wonderful_Pirates.mp3"
+	},	{
+		title = "Haul_Away_The_Bowline.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Haul_Away_The_Bowline.mp3"
+	},	{
+		title = "Out_On_The_Ocean_2.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Out_On_The_Ocean_2.mp3"
+	},	{
+		title = "Seasick.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Seasick.mp3"
+	},	{
+		title = "Seven_Seas.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Seven_Seas.mp3"
+	},	{
+		title = "Splice_The_Mainbrace.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/Splice_The_Mainbrace.mp3"
+	},	{
+		title = "What_Shall_We_Do_With_The_Drunken_Sailor_-_SpongeBob_Soundtrack.mp3",
+		url = "https://github.com/m-vd-v/sprites/raw/refs/heads/main/music/dnd/omgeving/zee/What_Shall_We_Do_With_The_Drunken_Sailor_-_SpongeBob_Soundtrack.mp3"
+	},
+}
